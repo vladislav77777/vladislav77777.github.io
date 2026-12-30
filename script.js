@@ -1,7 +1,7 @@
 const translations = {
     "en": {
-        "title": "Vladislav Grigorev | AI Engineer",
-        "metaDescription": "Vladislav Grigorev, AI Engineer. Multi-agent systems, RAG and LLM evaluation for payments and mobility. Explore live demos of Trace Ledger and Fleet Sourcing.",
+        "title": "Vladislav Grigorev | AI Engineer & Tech Lead",
+        "metaDescription": "Vladislav Grigorev, AI Engineer and Tech Lead with 5+ years in banking and mobility. I design distributed systems and AI agents for payment investigations and incident response.",
         "roles": [
             "Multi-agent systems",
             "Retrieval and RAG",
@@ -18,11 +18,11 @@ const translations = {
             "cv": "Open CV"
         },
         "hero": {
-            "identityRole": "AI Engineer",
+            "identityRole": "AI Engineer & Tech Lead",
             "identityContext": "Financial services · Mobility",
-            "eyebrow": "Python · FastAPI · LangGraph · Qwen",
-            "title": "I build AI agents for financial operations",
-            "description": "My agents investigate missing payouts and compare supplier bids. I run Qwen locally with llama.cpp and use FastAPI to coordinate the agents. You can inspect each decision before approving it.",
+            "eyebrow": "AI agents · Distributed systems",
+            "title": "I design AI systems for payment investigations",
+            "description": "I’ve spent 5+ years building software for banking and mobility. At Maxim Technology, I led a team of 10 and designed an event-driven architecture that lets pricing, dispatch and payments scale independently.",
             "ctaPrimary": "Explore projects",
             "ctaSecondary": "GitHub",
             "fact1": "Cyprus • GMT+3",
@@ -45,10 +45,10 @@ const translations = {
         },
         "about": {
             "kicker": "About",
-            "title": "From banking APIs to AI agents",
-            "profileTitle": "My background",
-            "profileText1": "At Allica Bank I built payment integrations handling up to 12,000 transaction requests a day. At Maxim Technology I led a team of ten working on ride pricing and dispatch.",
-            "profileText2": "I use the same approach in my AI projects. A model can choose which evidence to inspect. The service checks the amounts, applies the rules and asks a person to approve the next step.",
+            "title": "How I design AI systems",
+            "profileTitle": "Who makes the decision?",
+            "profileText1": "For payment investigations, I decide which steps agents can take on their own and when an operator needs to step in. An agent can choose which bank record to inspect. If the amounts differ, the payment service blocks reconciliation and an operator reviews the case.",
+            "profileText2": "I also build tools that help engineers investigate incidents. Before a release, I test whether agents call the right tools and can back up their conclusions with evidence.",
             "highlightsTitle": "What the demos show",
             "highlight1": "Follow a €765 payout from the wallet to a €756 bank settlement.",
             "highlight2": "Read the messages between agents and see why Java blocks reconciliation.",
@@ -122,8 +122,8 @@ const translations = {
         }
     },
     "ru": {
-        "title": "Vladislav Grigorev | AI Engineer",
-        "metaDescription": "Владислав Григорьев, AI Engineer. Мультиагентные системы, RAG и оценка LLM для платежей и сервисов поездок. Интерактивные демо Trace Ledger и Fleet Sourcing.",
+        "title": "Vladislav Grigorev | AI Engineer и техлид",
+        "metaDescription": "Владислав Григорьев, AI Engineer и техлид. Более 5 лет в банковской сфере и сервисах поездок. Проектирую распределённые системы и AI-агентов для проверки платежей и разбора инцидентов.",
         "roles": [
             "Мультиагентные системы",
             "Поиск и RAG",
@@ -140,11 +140,11 @@ const translations = {
             "cv": "Открыть CV"
         },
         "hero": {
-            "identityRole": "AI Engineer",
+            "identityRole": "AI Engineer и техлид",
             "identityContext": "Финтех · Сервисы поездок",
-            "eyebrow": "Python · FastAPI · LangGraph · Qwen",
-            "title": "Создаю AI-агентов для финансовых операций",
-            "description": "Мои агенты расследуют пропавшие выплаты и сравнивают предложения поставщиков. Запускаю Qwen локально через llama.cpp и координирую агентов через FastAPI. Каждое решение можно проверить до согласования.",
+            "eyebrow": "AI-агенты · Распределённые системы",
+            "title": "Проектирую AI‑системы для проверки платежей",
+            "description": "Более пяти лет разрабатываю сервисы для банков и платформ заказа поездок. В Maxim Technology руководил командой из 10 человек. Спроектировал событийную архитектуру, чтобы независимо масштабировать расчёт цен, распределение заказов и платежи.",
             "ctaPrimary": "Смотреть проекты",
             "ctaSecondary": "GitHub",
             "fact1": "Кипр • GMT+3",
@@ -167,10 +167,10 @@ const translations = {
         },
         "about": {
             "kicker": "Обо мне",
-            "title": "От банковских API к AI-агентам",
-            "profileTitle": "Мой опыт",
-            "profileText1": "В Allica Bank я разрабатывал платёжные интеграции с нагрузкой до 12 тысяч запросов в день. В Maxim Technology руководил командой из 10 человек, которая занималась ценообразованием и распределением заказов.",
-            "profileText2": "В AI-проектах я разделяю ответственность между моделью, сервисом и человеком. Агент выбирает, какие данные проверить. Сервис сверяет суммы и применяет правила. Человек утверждает следующий шаг.",
+            "title": "Как я проектирую AI-системы",
+            "profileTitle": "Кто принимает решение?",
+            "profileText1": "При расследовании спорных платежей я определяю, что агент может делать сам и когда нужен оператор. Например, агент выбирает, какую запись в банковской выписке проверить. Если суммы расходятся, платёжный сервис блокирует сверку и дело рассматривает оператор.",
+            "profileText2": "Для инженеров я разрабатываю инструменты, которые помогают найти причины сбоев. Перед выпуском проверяю, правильно ли агенты вызывают инструменты и подтверждаются ли их выводы данными.",
             "highlightsTitle": "Что можно проверить в демо",
             "highlight1": "Проследите путь выплаты от списания 765 € до зачисления 756 €.",
             "highlight2": "Изучите сообщения агентов и узнайте, почему Java блокирует сверку.",
