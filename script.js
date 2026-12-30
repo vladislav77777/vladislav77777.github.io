@@ -52,7 +52,7 @@ const translations = {
             "highlightsTitle": "What the demos show",
             "highlight1": "Follow a €765 payout from the wallet to a €756 bank settlement.",
             "highlight2": "Read the messages between agents and see why Java blocks reconciliation.",
-            "highlight3": "Compare 24 quotes for 118 brake kits in Berlin.",
+            "highlight3": "Compare 50 quotes for 118 brake kits in Berlin.",
             "highlight4": "Move the deadline from five to eight days to see where the €381.60 saving comes from."
         },
         "expertise": {
@@ -110,7 +110,7 @@ const translations = {
             "chapters": "Video chapters ↗",
             "close": "Close ×",
             "trace-ledger": "Five agents trace a missing €765 payout. Watch Temporal retry a failed bank lookup and follow the €9 difference to operator review.",
-            "fleet-sourcing": "Berlin needs 118 brake kits. Compare 24 quotes and see why the agents recommend a different supplier when you allow three more days.",
+            "fleet-sourcing": "A supplier backs out after approval. Watch the agents split Berlin’s order for 118 brake kits between two suppliers while Temporal keeps the completed checks.",
             "linkTracker": "Tracks source updates and sends Telegram alerts.",
             "cookainno": "Recipe assistant with recommendations and food analysis.",
             "fractal": "Multithreaded renderer focused on concurrency and performance.",
@@ -180,7 +180,7 @@ const translations = {
             "highlightsTitle": "Что можно проверить в демо",
             "highlight1": "Проследите путь выплаты от списания 765 € до зачисления 756 €.",
             "highlight2": "Изучите сообщения агентов и узнайте, почему Java блокирует сверку.",
-            "highlight3": "Сравните 24 предложения на поставку 118 комплектов тормозов в Берлин.",
+            "highlight3": "Сравните 50 предложений на поставку 118 комплектов тормозов в Берлин.",
             "highlight4": "Измените срок доставки с пяти до восьми дней и посмотрите, откуда берётся экономия 381,60 €."
         },
         "expertise": {
@@ -238,7 +238,7 @@ const translations = {
             "chapters": "Главы видео ↗",
             "close": "Закрыть ×",
             "trace-ledger": "Пять агентов выясняют, куда пропали 765 €. После сбоя Temporal повторяет запрос к банку. Агенты находят расхождение в 9 € и передают дело оператору.",
-            "fleet-sourcing": "Складу в Берлине нужно 118 комплектов тормозов. Сравните 24 предложения и узнайте, как изменится выбор агентов, если дать на доставку ещё три дня.",
+            "fleet-sourcing": "После согласования заказа поставщик отказывается от поставки. Temporal сохраняет результаты проверок, а агенты распределяют 118 комплектов тормозов между двумя поставщиками.",
             "linkTracker": "Отслеживает обновления и шлёт Telegram-уведомления.",
             "cookainno": "Recipe assistant с рекомендациями и food analysis.",
             "fractal": "Многопоточный рендеринг с упором на concurrency и performance.",
