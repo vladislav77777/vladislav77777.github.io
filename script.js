@@ -97,7 +97,10 @@ const translations = {
         },
         "projects": {
             "kicker": "Projects",
-            "title": "Pet projects",
+            "title": "Selected projects",
+            "demo": "Try demo ↗",
+            "trace-ledger": "Investigate a missing driver payout, recover from a worker crash and compare the wallet debit with the bank statement.",
+            "fleet-sourcing": "Compare bids for fleet parts, adjust the delivery deadline and review a purchase order against the depot budget.",
             "linkTracker": "Tracks source updates and sends Telegram alerts.",
             "cookainno": "Recipe assistant with recommendations and food analysis.",
             "fractal": "Multithreaded renderer focused on concurrency and performance.",
@@ -212,7 +215,10 @@ const translations = {
         },
         "projects": {
             "kicker": "Проекты",
-            "title": "Pet projects",
+            "title": "Избранные проекты",
+            "demo": "Открыть демо ↗",
+            "trace-ledger": "Разберите пропавшую выплату водителю, восстановите процесс после сбоя и сверьте списание с банковской выпиской.",
+            "fleet-sourcing": "Сравните предложения поставщиков запчастей, измените срок доставки и проверьте, укладывается ли заказ в бюджет склада.",
             "linkTracker": "Отслеживает обновления и шлёт Telegram-уведомления.",
             "cookainno": "Recipe assistant с рекомендациями и food analysis.",
             "fractal": "Многопоточный рендеринг с упором на concurrency и performance.",
