@@ -1,12 +1,11 @@
 const translations = {
     "en": {
-        "title": "Vladislav Grigorev | Software Engineer",
-        "metaDescription": "Vladislav Grigorev — Software Engineer with 5+ years in fintech and mobility. Java, Go, distributed systems, 15–20k RPS, and $12M+ in monthly ride transaction volume.",
+        "title": "Vladislav Grigorev | AI Engineer",
+        "metaDescription": "Vladislav Grigorev, AI Engineer. Multi-agent systems, RAG and LLM evaluation for payments and mobility. Explore live demos of Trace Ledger and Fleet Sourcing.",
         "roles": [
-            "Software Engineer",
-            "Java & Go",
-            "Distributed Systems",
-            "Backend Reliability"
+            "Multi-agent systems",
+            "Retrieval and RAG",
+            "LLM evaluation"
         ],
         "copyEmailSuccess": "Email copied to clipboard.",
         "copyEmailFail": "Copy failed. Please use the email link above.",
@@ -19,81 +18,82 @@ const translations = {
             "cv": "Open CV"
         },
         "hero": {
-            "identityRole": "Software Engineer",
-            "identityContext": "Fintech · mobility · distributed systems",
-            "eyebrow": "Java & Go · distributed systems · reliability",
-            "title": "I build systems that scale",
-            "description": "5+ years building distributed systems for fintech and mobility. I design backend services for predictable performance and reliable operation under load.",
-            "ctaPrimary": "Let's talk",
+            "identityRole": "AI Engineer",
+            "identityContext": "Financial services · Mobility",
+            "eyebrow": "Python · FastAPI · LangGraph · Qwen",
+            "title": "I build AI agents for financial operations",
+            "description": "My agents investigate missing payouts and compare supplier bids. I run Qwen locally with llama.cpp and use FastAPI to coordinate the agents. You can inspect each decision before approving it.",
+            "ctaPrimary": "Explore projects",
             "ctaSecondary": "GitHub",
             "fact1": "Cyprus • GMT+3",
             "fact2": "English C1 • Open to remote",
             "fact3": "Innopolis University • BSc CS"
         },
         "panel": {
-            "status": "Currently at Maxim Technology",
+            "status": "Tech Lead at Maxim Technology",
             "note": "",
-            "cardTitle": "Core strengths",
-            "cardItem1": "Scalable backend services for core product flows",
-            "cardItem2": "Reliable event processing with retries and schema safety",
-            "cardItem3": "Production systems that stay debuggable under load"
+            "cardTitle": "At Maxim Technology",
+            "cardItem1": "LLM agents investigate payouts and reconcile financial records.",
+            "cardItem2": "A RAG assistant helps engineers diagnose incidents.",
+            "cardItem3": "Regression tests check tool calls and flag unsupported claims."
         },
         "stats": {
-            "years": "Years in backend",
+            "years": "Years in software engineering",
             "rps": "Peak requests per second",
             "transactions": "Monthly ride transaction volume",
-            "incidents": "PostgreSQL query speedup"
+            "team": "People on the team I led"
         },
         "about": {
             "kicker": "About",
-            "title": "Engineering for real products",
-            "profileTitle": "Profile",
-            "profileText1": "I build distributed services for pricing, payments, and order processing across fintech and mobility platforms. My work spans system design, integrations, performance tuning, and production reliability.",
-            "profileText2": "I care about correctness, predictable performance, and systems that teams can operate and maintain. I also enjoy sharing technical decisions and helping teammates solve difficult problems.",
-            "highlightsTitle": "Selected wins",
-            "highlight1": "Led 4 backend engineers on a high-load mobility backend",
-            "highlight2": "15–20k RPS across ride pricing and order processing services",
-            "highlight3": "$12M+ in monthly ride transaction volume",
-            "highlight4": "Up to 12k financial transaction requests per day",
-            "highlight5": "Critical PostgreSQL queries: 900 ms → 440 ms"
+            "title": "From banking APIs to AI agents",
+            "profileTitle": "My background",
+            "profileText1": "At Allica Bank I built payment integrations handling up to 12,000 transaction requests a day. At Maxim Technology I led a team of ten working on ride pricing and dispatch.",
+            "profileText2": "I use the same approach in my AI projects. A model can choose which evidence to inspect. The service checks the amounts, applies the rules and asks a person to approve the next step.",
+            "highlightsTitle": "What the demos show",
+            "highlight1": "Follow a €765 payout from the wallet to a €756 bank settlement.",
+            "highlight2": "Read the messages between agents and see why Java blocks reconciliation.",
+            "highlight3": "Compare 24 quotes for 118 brake kits in Berlin.",
+            "highlight4": "Move the deadline from five to eight days to see where the €381.60 saving comes from."
         },
         "expertise": {
             "kicker": "Expertise",
-            "title": "Production stack",
-            "backendTitle": "Backend Engineering",
-            "dataTitle": "Data & Messaging",
-            "devopsTitle": "DevOps & Delivery",
-            "qualityTitle": "Quality & Observability"
-        },
-        "capabilities": {
-            "highloadTitle": "High-load backend systems",
-            "highloadText": "Services that stay stable under real traffic.",
-            "eventTitle": "Event-driven architectures",
-            "eventText": "Async flows with retries, DLQ, and schema safety.",
-            "reliabilityTitle": "Reliability engineering",
-            "reliabilityText": "Lower incident rate and clearer operations."
+            "title": "AI engineering stack",
+            "area0": "Models and inference",
+            "tools0": "OpenAI API, Anthropic API, Qwen, llama.cpp",
+            "area1": "Agent workflows",
+            "tools1": "LangGraph, LangChain, PydanticAI, Temporal, MCP, tool calling, structured outputs",
+            "area2": "Retrieval",
+            "tools2": "RAG, embeddings, vector search, pgvector, Elasticsearch",
+            "area3": "Evaluation and tracing",
+            "tools3": "LLM evaluations, regression tests, LangSmith, Jaeger, Prometheus, Grafana",
+            "area4": "APIs and services",
+            "tools4": "Python, FastAPI, Pydantic, TypeScript, Java, Spring Boot, Go",
+            "area5": "Data and deployment",
+            "tools5": "PostgreSQL, Redis, Kafka, Docker, Kubernetes, AWS, CI/CD"
         },
         "experience": {
             "kicker": "Experience",
-            "title": "Experience and impact",
-            "maximPeriod": "08/2023 – Present",
-            "maximRole": "Software Engineer",
-            "maxim1": "Led 4 backend engineers responsible for ride pricing and order processing services handling a combined peak load of 15–20k RPS.",
-            "maxim2": "Supported a mobility platform with $12M+ in monthly ride transaction volume.",
-            "maxim3": "Reduced pricing calculation latency and kept ride quote responses stable during peak traffic.",
-            "maxim4": "Reduced critical PostgreSQL query execution time from 900 ms to 440 ms through query redesign and composite indexes.",
-            "maxim5": "Introduced Redis and Spring Cache to reduce database load on frequently accessed data.",
-            "maxim6": "Strengthened Kafka processing with dead-letter queues, retries with backoff, and Confluent Schema Registry, reducing message-processing incidents.",
-            "allicaPeriod": "02/2021 – 07/2023",
+            "title": "Work and education",
+            "maximPeriod": "Aug 2023 – Present",
+            "maximRole": "Software Engineer / Tech Lead",
+            "maxim1": "Led a 10-person engineering team responsible for ride pricing, order distribution, and real-time decision-making across a global mobility platform handling 15–20k RPS and $12M+ in monthly transactions.",
+            "maxim2": "Designed and implemented a distributed dynamic pricing engine incorporating real-time demand, driver availability, geospatial data, and historical ride patterns.",
+            "maxim3": "Architected an event-driven platform for real-time processing of ride lifecycle events, enabling independent scaling of pricing, dispatch, and payment services.",
+            "maxim4": "Introduced LLM-powered agents for payment investigations, operational incident analysis, and automated reconciliation across internal financial systems.",
+            "maxim5": "Built a RAG-based internal engineering assistant integrating technical documentation, service dependencies, and historical incidents to accelerate production troubleshooting.",
+            "maxim6": "Led the migration of business-critical services from a monolithic architecture to independently deployable microservices, introducing resilience patterns, distributed tracing, and automated recovery.",
+            "allicaPeriod": "Feb 2021 – Jul 2023",
             "allicaRole": "Software Engineer",
-            "allica1": "Stabilized banking API integrations with input validation, timeouts, retries, and circuit breakers.",
-            "allica2": "Developed payment processing and banking integrations supporting up to 12k transaction requests per day.",
-            "allica3": "Improved incident diagnosis with Prometheus, Grafana, Jaeger, and trace IDs across distributed services.",
-            "allica4": "Introduced Avro schemas and Schema Registry compatibility checks to reduce incompatible event releases.",
-            "eduPeriod": "2022 - 2026",
-            "eduRole": "Bachelor's Degree - Computer Science (Software Engineering)",
-            "eduText": "Formal engineering base with hands-on backend work.",
-            "maxim7": "Used Kubernetes autoscaling and resource tuning to accommodate traffic spikes."
+            "allica1": "Built payment processing services and banking integrations handling up to 12,000 transaction requests per day.",
+            "allica2": "Hardened banking API integrations against upstream failures with input validation, timeouts, retries, and circuit breakers.",
+            "allica3": "Traced payment requests across distributed services using Jaeger and shared trace IDs. Used Prometheus and Grafana to investigate incidents.",
+            "allica4": "Introduced Avro schemas and Schema Registry compatibility checks to catch breaking changes before deploying new versions of banking services.",
+            "eduPeriod": "2022–2026",
+            "eduRole": "BSc in Computer Science (Software Engineering)",
+            "maxim7": "Owned technical roadmaps, architectural decisions, engineering standards, and production reliability across multiple backend services.",
+            "engineering": "Platform and leadership",
+            "agents": "AI systems",
+            "maxim8": "Established evaluation pipelines for AI agents, including regression testing, tool-call validation, hallucination detection, and human-in-the-loop approval workflows."
         },
         "projects": {
             "kicker": "Projects",
@@ -112,23 +112,22 @@ const translations = {
         },
         "contact": {
             "kicker": "Contact",
-            "title": "Let's build reliable systems",
-            "text": "Get in touch about software engineering opportunities, distributed systems, or backend work with Java and Go.",
+            "title": "Get in touch",
+            "text": "I’m open to remote AI engineering roles focused on LLM applications, agent orchestration and backend infrastructure.",
             "cv": "Open CV",
             "copy": "Copy email"
         },
         "footer": {
-            "text": "Built for clarity and signal."
+            "text": "AI Engineer"
         }
     },
     "ru": {
-        "title": "Vladislav Grigorev | Software Engineer",
-        "metaDescription": "Vladislav Grigorev — Software Engineer с опытом 5+ лет в финтехе и сервисах поездок. Java, Go, распределённые системы, 15–20k RPS и $12M+ объёма поездок в месяц.",
+        "title": "Vladislav Grigorev | AI Engineer",
+        "metaDescription": "Владислав Григорьев, AI Engineer. Мультиагентные системы, RAG и оценка LLM для платежей и сервисов поездок. Интерактивные демо Trace Ledger и Fleet Sourcing.",
         "roles": [
-            "Software Engineer",
-            "Java и Go",
-            "Распределённые системы",
-            "Надёжность сервисов"
+            "Мультиагентные системы",
+            "Поиск и RAG",
+            "Оценка качества LLM"
         ],
         "copyEmailSuccess": "Email скопирован.",
         "copyEmailFail": "Не удалось скопировать email. Используй ссылку выше.",
@@ -141,81 +140,82 @@ const translations = {
             "cv": "Открыть CV"
         },
         "hero": {
-            "identityRole": "Software Engineer",
-            "identityContext": "Финтех · сервисы поездок · распределённые системы",
-            "eyebrow": "Java и Go · распределённые системы · надёжность",
-            "title": "Создаю системы для высоких нагрузок",
-            "description": "5+ лет создаю распределённые системы для финтеха и сервисов поездок. Проектирую бэкенд с предсказуемой производительностью и надёжной работой под нагрузкой.",
-            "ctaPrimary": "Связаться",
+            "identityRole": "AI Engineer",
+            "identityContext": "Финтех · Сервисы поездок",
+            "eyebrow": "Python · FastAPI · LangGraph · Qwen",
+            "title": "Создаю AI-агентов для финансовых операций",
+            "description": "Мои агенты расследуют пропавшие выплаты и сравнивают предложения поставщиков. Запускаю Qwen локально через llama.cpp и координирую агентов через FastAPI. Каждое решение можно проверить до согласования.",
+            "ctaPrimary": "Смотреть проекты",
             "ctaSecondary": "GitHub",
             "fact1": "Кипр • GMT+3",
             "fact2": "Английский C1 • открыт к remote",
             "fact3": "Innopolis University • бакалавриат CS"
         },
         "panel": {
-            "status": "Сейчас в Maxim Technology",
+            "status": "Техлид в Maxim Technology",
             "note": "",
-            "cardTitle": "Сильные стороны",
-            "cardItem1": "Масштабируемые сервисы для ключевых задач продукта",
-            "cardItem2": "Надёжная обработка событий и совместимые схемы",
-            "cardItem3": "Системы, которые легко поддерживать"
+            "cardTitle": "В Maxim Technology",
+            "cardItem1": "LLM-агенты расследуют проблемы с выплатами и сверяют записи.",
+            "cardItem2": "RAG-ассистент помогает инженерам искать причины сбоев.",
+            "cardItem3": "Тесты проверяют вызовы инструментов и выявляют ошибки модели."
         },
         "stats": {
-            "years": "Лет в бэкенде",
+            "years": "Лет в разработке",
             "rps": "Запросов в секунду на пике",
             "transactions": "Объём поездок в месяц",
-            "incidents": "Ускорение PostgreSQL-запросов"
+            "team": "Человек в моей команде"
         },
         "about": {
             "kicker": "Обо мне",
-            "title": "Бэкенд для реальных продуктов",
-            "profileTitle": "Коротко",
-            "profileText1": "Разрабатываю распределённые сервисы для расчёта стоимости, платежей и обработки заказов в финтехе и сервисах поездок. Занимаюсь архитектурой, интеграциями, производительностью и надёжностью в production.",
-            "profileText2": "Для меня важны корректность, предсказуемая производительность и простота эксплуатации. Обсуждаю технические решения с командой и помогаю коллегам решать сложные задачи.",
-            "highlightsTitle": "Ключевые результаты",
-            "highlight1": "Руководил 4 backend-инженерами в нагруженном продукте",
-            "highlight2": "15–20k RPS в сервисах расчёта стоимости и обработки заказов",
-            "highlight3": "$12M+ объёма транзакций поездок в месяц",
-            "highlight4": "До 12k запросов на финансовые транзакции в день",
-            "highlight5": "Ключевые PostgreSQL-запросы: 900 мс → 440 мс"
+            "title": "От банковских API к AI-агентам",
+            "profileTitle": "Мой опыт",
+            "profileText1": "В Allica Bank я разрабатывал платёжные интеграции с нагрузкой до 12 тысяч запросов в день. В Maxim Technology руководил командой из 10 человек, которая занималась ценообразованием и распределением заказов.",
+            "profileText2": "В AI-проектах я разделяю ответственность между моделью, сервисом и человеком. Агент выбирает, какие данные проверить. Сервис сверяет суммы и применяет правила. Человек утверждает следующий шаг.",
+            "highlightsTitle": "Что можно проверить в демо",
+            "highlight1": "Проследите путь выплаты от списания 765 € до зачисления 756 €.",
+            "highlight2": "Изучите сообщения агентов и узнайте, почему Java блокирует сверку.",
+            "highlight3": "Сравните 24 предложения на поставку 118 комплектов тормозов в Берлин.",
+            "highlight4": "Измените срок доставки с пяти до восьми дней и посмотрите, откуда берётся экономия 381,60 €."
         },
         "expertise": {
             "kicker": "Стек",
-            "title": "Рабочий стек",
-            "backendTitle": "Backend Engineering",
-            "dataTitle": "Data & Messaging",
-            "devopsTitle": "DevOps & Delivery",
-            "qualityTitle": "Quality & Observability"
-        },
-        "capabilities": {
-            "highloadTitle": "High-load backend systems",
-            "highloadText": "Сервисы, которые держат реальный трафик.",
-            "eventTitle": "Event-driven architectures",
-            "eventText": "Асинхронные потоки с retries, DLQ и schema safety.",
-            "reliabilityTitle": "Reliability engineering",
-            "reliabilityText": "Меньше инцидентов и понятнее эксплуатация."
+            "title": "Стек AI-инженера",
+            "area0": "Модели и инференс",
+            "tools0": "OpenAI API, Anthropic API, Qwen, llama.cpp",
+            "area1": "Оркестрация агентов",
+            "tools1": "LangGraph, LangChain, PydanticAI, Temporal, MCP, вызов инструментов, структурированные ответы",
+            "area2": "Поиск и RAG",
+            "tools2": "RAG, эмбеддинги, векторный поиск, pgvector, Elasticsearch",
+            "area3": "Оценка и трассировка",
+            "tools3": "оценка LLM, регрессионные тесты, LangSmith, Jaeger, Prometheus, Grafana",
+            "area4": "API и сервисы",
+            "tools4": "Python, FastAPI, Pydantic, TypeScript, Java, Spring Boot, Go",
+            "area5": "Данные и инфраструктура",
+            "tools5": "PostgreSQL, Redis, Kafka, Docker, Kubernetes, AWS, CI/CD"
         },
         "experience": {
             "kicker": "Опыт",
-            "title": "Опыт и результаты",
-            "maximPeriod": "08/2023 – Сейчас",
-            "maximRole": "Software Engineer",
-            "maxim1": "Руководил командой из 4 backend-инженеров в сервисах расчёта стоимости и обработки заказов с суммарной пиковой нагрузкой 15–20k RPS.",
-            "maxim2": "Поддерживал платформу с объёмом транзакций поездок $12M+ в месяц.",
-            "maxim3": "Сократил задержки расчёта стоимости и стабилизировал ответы сервиса на пике нагрузки.",
-            "maxim4": "Сократил время выполнения ключевых PostgreSQL-запросов с 900 до 440 мс за счёт переработки запросов и составных индексов.",
-            "maxim5": "Внедрил Redis и Spring Cache, снизив нагрузку на базу данных при чтении часто запрашиваемых данных.",
-            "maxim6": "Повысил надёжность Kafka-пайплайнов с помощью DLQ, повторных попыток с backoff и Confluent Schema Registry, сократив число инцидентов обработки сообщений.",
-            "allicaPeriod": "02/2021 – 07/2023",
+            "title": "Работа и образование",
+            "maximPeriod": "Август 2023 — настоящее время",
+            "maximRole": "Software Engineer / Tech Lead",
+            "maxim1": "Руководил командой из 10 человек. Мы отвечали за расчёт стоимости поездок, распределение заказов и принятие решений в реальном времени. В пике платформа обрабатывает 15–20 тыс. запросов в секунду, оборот поездок превышает $12 млн в месяц.",
+            "maxim2": "Спроектировал и реализовал распределённую систему динамического ценообразования. Она учитывает текущий спрос, доступность водителей, географию и историю поездок.",
+            "maxim3": "Спроектировал событийную архитектуру для обработки поездок в реальном времени. Сервисы расчёта цены, распределения заказов и платежей можно масштабировать независимо.",
+            "maxim4": "Внедрил LLM-агентов для расследования проблем с выплатами, анализа инцидентов и автоматической сверки данных между финансовыми системами.",
+            "maxim5": "Создал внутреннего RAG-ассистента для инженеров. При разборе сбоев он находит информацию в документации, связях между сервисами и отчётах о прошлых инцидентах.",
+            "maxim6": "Руководил переносом критичных функций из монолита в микросервисы с независимым развёртыванием. Внедрил механизмы отказоустойчивости, распределённую трассировку и автоматическое восстановление.",
+            "allicaPeriod": "Февраль 2021 — июль 2023",
             "allicaRole": "Software Engineer",
-            "allica1": "Стабилизировал банковские API-интеграции с помощью валидации данных, таймаутов, повторных попыток и circuit breakers.",
-            "allica2": "Разрабатывал обработку платежей и банковские интеграции с нагрузкой до 12k запросов на транзакции в день.",
-            "allica3": "Улучшил диагностику инцидентов с помощью Prometheus, Grafana, Jaeger и trace ID в распределённых сервисах.",
-            "allica4": "Внедрил Avro-схемы и проверки совместимости в Schema Registry, сократив число несовместимых релизов событий.",
-            "eduPeriod": "2022 - 2026",
-            "eduRole": "Бакалавриат - Computer Science (Software Engineering)",
-            "eduText": "Сильная инженерная база плюс практический backend.",
-            "maxim7": "Настроил автомасштабирование и ресурсы сервисов в Kubernetes для работы при всплесках трафика."
+            "allica1": "Разрабатывал платёжные сервисы и банковские интеграции, которые обрабатывали до 12 тысяч запросов на проведение транзакций в день.",
+            "allica2": "Защитил банковские интеграции от сбоев внешних API с помощью валидации, тайм-аутов, повторных запросов и автоматического отключения недоступных зависимостей.",
+            "allica3": "Отслеживал путь платежа между сервисами по сквозным идентификаторам в Jaeger. Для расследования инцидентов использовал Prometheus и Grafana.",
+            "allica4": "Внедрил схемы Avro и проверки совместимости в Schema Registry, чтобы выявлять несовместимые изменения до выпуска банковских сервисов.",
+            "eduPeriod": "2022–2026",
+            "eduRole": "Бакалавриат по информатике (программная инженерия)",
+            "maxim7": "Отвечал за технические планы, архитектурные решения, стандарты разработки и надёжность нескольких бэкенд-сервисов.",
+            "engineering": "Платформа и команда",
+            "agents": "AI-системы",
+            "maxim8": "Настроил оценку качества AI-агентов, включая регрессионные тесты, проверку вызовов инструментов, выявление галлюцинаций и контроль решений, требующих одобрения человека."
         },
         "projects": {
             "kicker": "Проекты",
@@ -234,13 +234,13 @@ const translations = {
         },
         "contact": {
             "kicker": "Контакты",
-            "title": "Открыт к инженерным задачам",
-            "text": "Свяжись со мной, чтобы обсудить инженерные роли, распределённые системы или разработку бэкенда на Java и Go.",
+            "title": "Связаться со мной",
+            "text": "Открыт к удалённой работе AI-инженером. Мне интересны приложения на базе LLM, оркестрация агентов и бэкенд-инфраструктура.",
             "cv": "Открыть CV",
             "copy": "Скопировать email"
         },
         "footer": {
-            "text": "Сделано с упором на ясность."
+            "text": "AI Engineer"
         }
     }
 };
@@ -439,7 +439,7 @@ const statsObserver = new IntersectionObserver((entries, observer) => {
     threshold: 0.75
 });
 
-statValues.forEach((value) => statsObserver.observe(value));
+if (!prefersReducedMotion) statValues.forEach((value) => statsObserver.observe(value));
 
 const sections = Array.from(document.querySelectorAll('main section[id]'));
 

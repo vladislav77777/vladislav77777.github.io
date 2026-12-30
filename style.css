@@ -399,11 +399,6 @@ html[lang="ru"] .hero-copy h1 {
     font-size: clamp(2.3rem, 3.7vw, 4.2rem);
 }
 
-html[lang="ru"] .focus-card li:nth-child(2) {
-    white-space: nowrap;
-    font-size: 0.97rem;
-}
-
 .hero-typed-line {
     display: inline-flex;
     align-items: center;
@@ -718,19 +713,13 @@ html[lang="ru"] .focus-card li:nth-child(2) {
 }
 
 .expertise-grid,
-.capabilities-grid,
 .projects-grid {
     display: grid;
     gap: 1.25rem;
 }
 
 .expertise-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-}
-
-.capabilities-grid {
     grid-template-columns: repeat(3, minmax(0, 1fr));
-    margin-top: 1.25rem;
 }
 
 .capability-card i {
@@ -760,7 +749,7 @@ html[lang="ru"] .focus-card li:nth-child(2) {
 
 .timeline-meta {
     display: grid;
-    grid-template-columns: minmax(0, 1fr) clamp(18rem, 28vw, 28rem);
+    grid-template-columns: minmax(0, 1fr) clamp(24rem, 32vw, 32rem);
     align-items: start;
     gap: 1rem 2rem;
     margin-bottom: 1.05rem;
@@ -808,9 +797,23 @@ html[lang="ru"] .focus-card li:nth-child(2) {
     padding-left: 1.3rem;
 }
 
-.timeline-card .timeline-note {
-    margin-top: 0.35rem;
-    max-width: 48rem;
+.role-details {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 25rem), 1fr));
+    gap: 1.5rem;
+    margin-top: 1.5rem;
+}
+
+.role-details h4 {
+    color: var(--cyan);
+}
+
+.role-stack {
+    margin-top: 1.3rem;
+    border-top: 1px solid var(--border);
+    padding-top: 1rem;
+    font-size: .9rem;
+    color: var(--muted);
 }
 
 .projects-grid {
@@ -1165,7 +1168,6 @@ body:has(.project-player[open]) {
     .contact-shell,
     .about-grid,
     .expertise-grid,
-    .capabilities-grid,
     .projects-grid {
         grid-template-columns: minmax(0, 1fr);
     }
@@ -1176,10 +1178,6 @@ body:has(.project-player[open]) {
 
     .hero-facts {
         flex-wrap: wrap;
-    }
-
-    html[lang="ru"] .focus-card li:nth-child(2) {
-        white-space: normal;
     }
 
     .timeline-meta {
@@ -1283,6 +1281,34 @@ body:has(.project-player[open]) {
 
     .contact-shell {
         padding: 1.25rem;
+    }
+}
+
+@media (max-width: 360px) {
+    .hero-identity, .contact-shell, .timeline-card {
+        padding: 1rem;
+    }
+
+    .hero-identity {
+        gap: .75rem;
+    }
+
+    .hero-identity .hero-avatar-shell {
+        flex-basis: 5rem;
+        width: 5rem;
+        height: 5rem;
+    }
+
+    .hero-identity .hero-name {
+        font-size: 1.8rem;
+    }
+
+    .hero-facts, .timeline-period, .eyebrow {
+        white-space: normal;
+    }
+
+    .contact-card, .hero-panel, .stat-card {
+        min-width: 0;
     }
 }
 

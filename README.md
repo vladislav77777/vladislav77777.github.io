@@ -1,6 +1,6 @@
 Portfolio site
 ========================
-This is my personal portfolio website showcasing my skills, projects, and experience as a Software Engineer working with Java and Go. It highlights my expertise in building distributed systems for fintech and mobility, improving production reliability, and scaling backend services.
+My [AI engineering portfolio](https://vladislav77777.github.io/) covers multi-agent systems, retrieval, LLM evaluation and distributed services. It includes project summaries in English and Russian with links to the Trace Ledger and Fleet Sourcing demos.
 
 Used technologies:
 - HTML :smiley_cat:
