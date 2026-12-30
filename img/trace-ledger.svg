@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" role="img" width="1200" height="300" viewBox="0 0 1200 300" font-family="Arial, Helvetica, sans-serif">
+<title>Trace Ledger — SEPA payout investigations</title>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M1 1L7 4L1 7" fill="none" stroke="#a8b7c9" stroke-width="1.3"/></marker><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#354251"/></pattern></defs>
+<rect x="0" y="0" width="1200" height="300" rx="0" fill="#11161e" stroke="none" stroke-width="2"/>
+
+<defs>
+<linearGradient id="wire"><stop stop-color="#11161e"/><stop offset=".32" stop-color="#6fe0c0"/><stop offset=".7" stop-color="#ffc265"/><stop offset="1" stop-color="#ff9875"/></linearGradient>
+<g id="ring"><ellipse rx="159" ry="97" transform="rotate(0)"/>
+<ellipse rx="159" ry="97" transform="rotate(3)"/>
+<ellipse rx="159" ry="97" transform="rotate(6)"/>
+<ellipse rx="159" ry="97" transform="rotate(9)"/>
+<ellipse rx="159" ry="97" transform="rotate(12)"/>
+<ellipse rx="159" ry="97" transform="rotate(15)"/>
+<ellipse rx="159" ry="97" transform="rotate(18)"/>
+<ellipse rx="159" ry="97" transform="rotate(21)"/>
+<ellipse rx="159" ry="97" transform="rotate(24)"/>
+<ellipse rx="159" ry="97" transform="rotate(27)"/></g>
+</defs>
+<rect x="600" y="0" width="600" height="300" rx="0" fill="url(#grid)" stroke="none" stroke-width="2"/>
+<g transform="translate(935 150)" stroke="#ffc265" opacity=".38" stroke-width=".8" fill="none">
+<use xlink:href="#ring" transform="rotate(0)"/>
+<use xlink:href="#ring" transform="rotate(30)"/>
+<use xlink:href="#ring" transform="rotate(60)"/>
+<use xlink:href="#ring" transform="rotate(90)"/>
+<use xlink:href="#ring" transform="rotate(120)"/>
+<use xlink:href="#ring" transform="rotate(150)"/></g>
+<g stroke="url(#wire)" fill="none" stroke-width="1.3">
+<path d="M470 28C660 295 680 -102 828 150S1070 308 1250 -80"/>
+<path d="M470 38C660 283 680 -81 828 150S1070 294 1250 -60"/>
+<path d="M470 48C660 271 680 -60 828 150S1070 280 1250 -40"/>
+<path d="M470 58C660 259 680 -39 828 150S1070 266 1250 -20"/>
+<path d="M470 68C660 247 680 -18 828 150S1070 252 1250 0"/>
+<path d="M470 78C660 235 680 3 828 150S1070 238 1250 20"/>
+<path d="M470 88C660 223 680 24 828 150S1070 224 1250 40"/>
+<path d="M470 98C660 211 680 45 828 150S1070 210 1250 60"/>
+<path d="M470 108C660 199 680 66 828 150S1070 196 1250 80"/>
+<path d="M470 118C660 187 680 87 828 150S1070 182 1250 100"/>
+<path d="M470 128C660 175 680 108 828 150S1070 168 1250 120"/>
+<path d="M470 138C660 163 680 129 828 150S1070 154 1250 140"/>
+<path d="M470 148C660 151 680 150 828 150S1070 140 1250 160"/>
+<path d="M470 158C660 139 680 171 828 150S1070 126 1250 180"/>
+<path d="M470 168C660 127 680 192 828 150S1070 112 1250 200"/>
+<path d="M470 178C660 115 680 213 828 150S1070 98 1250 220"/>
+<path d="M470 188C660 103 680 234 828 150S1070 84 1250 240"/>
+<path d="M470 198C660 91 680 255 828 150S1070 70 1250 260"/>
+<path d="M470 208C660 79 680 276 828 150S1070 56 1250 280"/>
+<path d="M470 218C660 67 680 297 828 150S1070 42 1250 300"/>
+<path d="M470 228C660 55 680 318 828 150S1070 28 1250 320"/>
+<path d="M470 238C660 43 680 339 828 150S1070 14 1250 340"/>
+<path d="M470 248C660 31 680 360 828 150S1070 0 1250 360"/>
+<path d="M470 258C660 19 680 381 828 150S1070 -14 1250 380"/>
+<path d="M470 268C660 7 680 402 828 150S1070 -28 1250 400"/>
+</g>
+<circle cx="935" cy="150" r="90" stroke="#ffc265" stroke-width="1.5" fill="#11161e"/><circle cx="935" cy="150" r="81" stroke="#354251" stroke-width="1" fill="#11161e"/>
+<text x="935" y="132" font-size="17" fill="#a8b7c9" font-weight="600" text-anchor="middle" font-family="Consolas, Courier New, monospace" letter-spacing="1">TR-8039</text><text x="935" y="177" font-size="36" fill="#ffc265" font-weight="700" text-anchor="middle" letter-spacing="-1">−€9.00</text>
+<path transform="translate(58 53) scale(1.34)" fill="#ffc265" d="M1 4h26l-6 6H1zm0 9h17l-6 6H1zm0 9h9l-5 5H1z"/>
+<text x="112" y="82" font-size="19" fill="#ffc265" font-weight="600" text-anchor="start" font-family="Consolas, Courier New, monospace" letter-spacing="1">PAYMENT OPERATIONS</text>
+<text x="53" y="175" font-size="77" fill="#f6f7fa" font-weight="700" text-anchor="start" letter-spacing="-3.6">Trace Ledger</text>
+<text x="59" y="230" font-size="31" fill="#a8b7c9" font-weight="400" text-anchor="start">SEPA payout investigations</text>
+
+</svg>

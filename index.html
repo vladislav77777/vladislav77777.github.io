@@ -10,7 +10,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css?v=portfolio-2">
+    <link rel="stylesheet" href="style.css?v=portfolio-4">
     <script src="https://kit.fontawesome.com/fdaac89f29.js" crossorigin="anonymous"></script>
 </head>
 
@@ -275,33 +275,37 @@
                 </div>
 
                 <div class="projects-grid featured-projects">
-                    <article class="project-card reveal">
-                        <a href="https://vladislav77777.github.io/trace-ledger/" target="_blank" rel="noopener noreferrer">
-                            <img src="img/trace-ledger.png" loading="lazy" alt="Trace Ledger demo">
-                        </a>
-                        <div class="project-body">
-                            <div class="tag-row"><span>Java</span><span>Temporal</span><span>Python</span><span>React</span></div>
-                            <h3>Trace Ledger</h3>
-                            <p data-i18n="projects.trace-ledger">Trace a missing payout, resume a saved investigation and review the evidence checked by Java and a Qwen agent.</p>
-                            <div class="project-links">
-                                <a href="https://vladislav77777.github.io/trace-ledger/" target="_blank" rel="noopener noreferrer" data-i18n="projects.demo">Try demo ↗</a>
-                                <a href="https://github.com/vladislav77777/trace-ledger" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-                            </div>
+                    <article class="feature reveal trace-ledger">
+                        <h3><img src="img/trace-ledger.svg" alt="Trace Ledger" width="1200" height="300" loading="lazy"></h3>
+                        <div class="feature-copy">
+                            <small>Java · Python · React · Qwen</small>
+                            <p data-i18n="projects.trace-ledger">A driver in Porto reports a missing €765 payout. Follow the agents as they match the bank reference and uncover a €9 shortfall.</p>
                         </div>
+                        <a class="film" href="https://vladislav77777.github.io/trace-ledger/video.html" aria-haspopup="dialog">
+                            <img src="img/trace-ledger.png" alt="Trace Ledger" loading="lazy">
+                            <span class="film-label"><span data-i18n="projects.watch">Watch demo</span> <time datetime="PT29S">00:29</time></span>
+                        </a>
+                        <nav class="feature-links" aria-label="Trace Ledger">
+                            <a href="https://vladislav77777.github.io/trace-ledger/" target="_blank" rel="noopener noreferrer" data-i18n="projects.demo">Try demo ↗</a>
+                            <a href="https://github.com/vladislav77777/trace-ledger" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                            <a href="https://github.com/vladislav77777/trace-ledger#architecture" target="_blank" rel="noopener noreferrer" data-i18n="projects.architecture">Architecture ↗</a>
+                        </nav>
                     </article>
-                    <article class="project-card reveal">
-                        <a href="https://vladislav77777.github.io/fleet-sourcing/" target="_blank" rel="noopener noreferrer">
-                            <img src="img/fleet-sourcing.png" loading="lazy" alt="Fleet Sourcing demo">
-                        </a>
-                        <div class="project-body">
-                            <div class="tag-row"><span>TypeScript</span><span>Next.js</span><span>Medusa</span><span>PydanticAI</span></div>
-                            <h3>Fleet Sourcing</h3>
-                            <p data-i18n="projects.fleet-sourcing">Compare supplier bids by delivery date and ask a Qwen agent to check the trade-offs before approving a sandbox order.</p>
-                            <div class="project-links">
-                                <a href="https://vladislav77777.github.io/fleet-sourcing/" target="_blank" rel="noopener noreferrer" data-i18n="projects.demo">Try demo ↗</a>
-                                <a href="https://github.com/vladislav77777/fleet-sourcing" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-                            </div>
+                    <article class="feature reveal fleet-sourcing">
+                        <h3><img src="img/fleet-sourcing.svg" alt="Fleet Sourcing" width="1200" height="300" loading="lazy"></h3>
+                        <div class="feature-copy">
+                            <small>TypeScript · Next.js · Python · Qwen</small>
+                            <p data-i18n="projects.fleet-sourcing">Berlin needs 118 brake kits. Compare 24 quotes and see why the agents recommend a different supplier when you allow three more days.</p>
                         </div>
+                        <a class="film" href="https://vladislav77777.github.io/fleet-sourcing/video.html" aria-haspopup="dialog">
+                            <img src="img/fleet-sourcing.png" alt="Fleet Sourcing" loading="lazy">
+                            <span class="film-label"><span data-i18n="projects.watch">Watch demo</span> <time datetime="PT28S">00:28</time></span>
+                        </a>
+                        <nav class="feature-links" aria-label="Fleet Sourcing">
+                            <a href="https://vladislav77777.github.io/fleet-sourcing/" target="_blank" rel="noopener noreferrer" data-i18n="projects.demo">Try demo ↗</a>
+                            <a href="https://github.com/vladislav77777/fleet-sourcing" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                            <a href="https://github.com/vladislav77777/fleet-sourcing#architecture" target="_blank" rel="noopener noreferrer" data-i18n="projects.architecture">Architecture ↗</a>
+                        </nav>
                     </article>
                 </div>
 
@@ -400,7 +404,15 @@
         </div>
     </footer>
 
-    <script src="script.js?v=portfolio-3"></script>
+    <dialog class="project-player" aria-labelledby="film-title">
+        <div class="player-bar">
+            <strong id="film-title"></strong>
+            <a data-i18n="projects.chapters" target="_blank" rel="noopener noreferrer">Video chapters ↗</a>
+            <button type="button" autofocus data-i18n="projects.close">Close ×</button>
+        </div>
+        <video controls playsinline muted preload="none"></video>
+    </dialog>
+    <script src="script.js?v=portfolio-4"></script>
 </body>
 
 </html>

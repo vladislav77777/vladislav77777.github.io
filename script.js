@@ -99,8 +99,12 @@ const translations = {
             "kicker": "Projects",
             "title": "Selected projects",
             "demo": "Try demo ↗",
-            "trace-ledger": "Trace a missing payout, resume a saved investigation and review the evidence checked by Java and a Qwen agent.",
-            "fleet-sourcing": "Compare supplier bids by delivery date and ask a Qwen agent to check the trade-offs before approving a sandbox order.",
+            "watch": "Watch demo",
+            "architecture": "Architecture ↗",
+            "chapters": "Video chapters ↗",
+            "close": "Close ×",
+            "trace-ledger": "A driver in Porto reports a missing €765 payout. Follow the agents as they match the bank reference and uncover a €9 shortfall.",
+            "fleet-sourcing": "Berlin needs 118 brake kits. Compare 24 quotes and see why the agents recommend a different supplier when you allow three more days.",
             "linkTracker": "Tracks source updates and sends Telegram alerts.",
             "cookainno": "Recipe assistant with recommendations and food analysis.",
             "fractal": "Multithreaded renderer focused on concurrency and performance.",
@@ -217,8 +221,12 @@ const translations = {
             "kicker": "Проекты",
             "title": "Избранные проекты",
             "demo": "Открыть демо ↗",
-            "trace-ledger": "Найдите пропавшую выплату, возобновите расследование и проверьте результаты сверки на Java и выводы агента Qwen.",
-            "fleet-sourcing": "Сравните цены поставщиков при разных сроках доставки и проверьте выводы агента Qwen перед согласованием тестового заказа.",
+            "watch": "Смотреть видео",
+            "architecture": "Архитектура ↗",
+            "chapters": "Главы видео ↗",
+            "close": "Закрыть ×",
+            "trace-ledger": "Водитель из Порту не получил 765 €. Посмотрите, как агенты находят перевод в выписке и выясняют, что не хватает 9 €.",
+            "fleet-sourcing": "Складу в Берлине нужно 118 комплектов тормозов. Сравните 24 предложения и узнайте, как изменится выбор агентов, если дать на доставку ещё три дня.",
             "linkTracker": "Отслеживает обновления и шлёт Telegram-уведомления.",
             "cookainno": "Recipe assistant с рекомендациями и food analysis.",
             "fractal": "Многопоточный рендеринг с упором на concurrency и performance.",
@@ -490,3 +498,31 @@ if (copyEmailButton && copyFeedback) {
         }
     });
 }
+
+const player = document.querySelector('.project-player');
+const film = player.querySelector('video');
+
+document.querySelectorAll('.film').forEach(link => {
+    link.addEventListener('click', event => {
+        if (!player.showModal || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+
+        event.preventDefault();
+        player.querySelector('strong').textContent = link.querySelector('img').alt;
+        player.querySelector('a').href = link.href;
+        film.src = new URL('walkthrough.mp4', link.href).href;
+        player.showModal();
+        film.play().catch(() => {
+            // Native controls stay available if autoplay is blocked.
+        });
+    });
+});
+
+player.querySelector('button').addEventListener('click', () => player.close());
+player.addEventListener('click', event => {
+    if (event.target === player) player.close();
+});
+player.addEventListener('close', () => {
+    film.pause();
+    film.removeAttribute('src');
+    film.load();
+});

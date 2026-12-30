@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" role="img" width="1200" height="300" viewBox="0 0 1200 300" font-family="Arial, Helvetica, sans-serif">
+<title>Fleet Sourcing — procurement for fleet maintenance</title>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M1 1L7 4L1 7" fill="none" stroke="#565b54" stroke-width="1.3"/></marker><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.4" fill="#cdcec6"/></pattern></defs>
+<rect x="0" y="0" width="1200" height="300" rx="0" fill="#f6f5ef" stroke="none" stroke-width="2"/>
+
+<defs>
+<g id="vents"><circle cx="0" cy="123" r="2.9" stroke="#20231f" stroke-width="1.2" fill="#f6f5ef"/><circle cx="5" cy="135" r="2.9" stroke="#20231f" stroke-width="1.2" fill="#f6f5ef"/><circle cx="10" cy="147" r="2.9" stroke="#20231f" stroke-width="1.2" fill="#f6f5ef"/></g>
+<g id="lug"><circle cx="0" cy="62" r="13" stroke="#20231f" stroke-width="1.6" fill="#f6f5ef"/><circle cx="0" cy="62" r="8" stroke="#20231f" stroke-width="1.3" fill="#cccfc7"/></g>
+<pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M0 6L6 0" stroke="#babcb5" stroke-width="1"/></pattern>
+</defs>
+<rect x="650" y="0" width="550" height="300" rx="0" fill="url(#grid)" stroke="none" stroke-width="2"/>
+<path d="M670 152H1170M912 0V300M716 0V300M1108 0V300" stroke="#565b54" stroke-width="1" fill="none" stroke-dasharray="14 5 2 5"/>
+<g transform="translate(912 150) rotate(-17)">
+<circle cx="0" cy="0" r="170" stroke="#20231f" stroke-width="2.6" fill="url(#hatch)"/><circle cx="0" cy="0" r="159" stroke="#20231f" stroke-width="2" fill="#f6f5ef"/><circle cx="0" cy="0" r="108" stroke="#20231f" stroke-width="2" fill="url(#hatch)"/><circle cx="0" cy="0" r="98" stroke="#20231f" stroke-width="2" fill="#f6f5ef"/><circle cx="0" cy="0" r="88" stroke="#20231f" stroke-width="2" fill="none"/><circle cx="0" cy="0" r="42" stroke="#20231f" stroke-width="3" fill="#e1e2db"/><circle cx="0" cy="0" r="35" stroke="#20231f" stroke-width="2" fill="#f6f5ef"/>
+<use xlink:href="#vents" transform="rotate(0)"/>
+<use xlink:href="#vents" transform="rotate(10)"/>
+<use xlink:href="#vents" transform="rotate(20)"/>
+<use xlink:href="#vents" transform="rotate(30)"/>
+<use xlink:href="#vents" transform="rotate(40)"/>
+<use xlink:href="#vents" transform="rotate(50)"/>
+<use xlink:href="#vents" transform="rotate(60)"/>
+<use xlink:href="#vents" transform="rotate(70)"/>
+<use xlink:href="#vents" transform="rotate(80)"/>
+<use xlink:href="#vents" transform="rotate(90)"/>
+<use xlink:href="#vents" transform="rotate(100)"/>
+<use xlink:href="#vents" transform="rotate(110)"/>
+<use xlink:href="#vents" transform="rotate(120)"/>
+<use xlink:href="#vents" transform="rotate(130)"/>
+<use xlink:href="#vents" transform="rotate(140)"/>
+<use xlink:href="#vents" transform="rotate(150)"/>
+<use xlink:href="#vents" transform="rotate(160)"/>
+<use xlink:href="#vents" transform="rotate(170)"/>
+<use xlink:href="#vents" transform="rotate(180)"/>
+<use xlink:href="#vents" transform="rotate(190)"/>
+<use xlink:href="#vents" transform="rotate(200)"/>
+<use xlink:href="#vents" transform="rotate(210)"/>
+<use xlink:href="#vents" transform="rotate(220)"/>
+<use xlink:href="#vents" transform="rotate(230)"/>
+<use xlink:href="#vents" transform="rotate(240)"/>
+<use xlink:href="#vents" transform="rotate(250)"/>
+<use xlink:href="#vents" transform="rotate(260)"/>
+<use xlink:href="#vents" transform="rotate(270)"/>
+<use xlink:href="#vents" transform="rotate(280)"/>
+<use xlink:href="#vents" transform="rotate(290)"/>
+<use xlink:href="#vents" transform="rotate(300)"/>
+<use xlink:href="#vents" transform="rotate(310)"/>
+<use xlink:href="#vents" transform="rotate(320)"/>
+<use xlink:href="#vents" transform="rotate(330)"/>
+<use xlink:href="#vents" transform="rotate(340)"/>
+<use xlink:href="#vents" transform="rotate(350)"/>
+<use xlink:href="#lug" transform="rotate(0)"/>
+<use xlink:href="#lug" transform="rotate(72)"/>
+<use xlink:href="#lug" transform="rotate(144)"/>
+<use xlink:href="#lug" transform="rotate(216)"/>
+<use xlink:href="#lug" transform="rotate(288)"/>
+<path d="M-181 0H181M0 -181V181" stroke="#20231f" stroke-width="1" fill="none" stroke-dasharray="10 3 2 3"/>
+<path fill="#ff5825" stroke="#20231f" stroke-width="3" d="M99 -85L124 -109L152 -97Q208 0 152 97L124 109L99 85L98 59L112 39V-39L98 -59Z"/>
+<path d="M111 -76L129 -92Q181 0 129 92L111 76M128 -39V39M138 -39V39" stroke="#20231f" stroke-width="2" fill="none" />
+<circle cx="126" cy="65" r="6" stroke="#20231f" stroke-width="2" fill="none"/><circle cx="126" cy="-65" r="6" stroke="#20231f" stroke-width="2" fill="none"/>
+</g>
+<path d="M915 150L1010 240H1158M802 65H670" stroke="#20231f" stroke-width="1.6" fill="none" /><circle cx="915" cy="150" r="4" stroke="#20231f" stroke-width="2" fill="#20231f"/><circle cx="802" cy="65" r="4" stroke="#20231f" stroke-width="2" fill="#20231f"/>
+<text x="1158" y="265" font-size="18" fill="#20231f" font-weight="600" text-anchor="end" font-family="Consolas, Courier New, monospace" letter-spacing="1">BRK-42</text>
+<path transform="translate(57 54) scale(1.3)" fill="#f54912" d="M0 26 12 1h7L7 26zm10 0L22 1h7L17 26zm10 0 5-12h6l-6 12z"/>
+<text x="117" y="81" font-size="19" fill="#d93d0c" font-weight="600" text-anchor="start" font-family="Consolas, Courier New, monospace" letter-spacing="1">FLEET MAINTENANCE</text>
+<text x="53" y="175" font-size="77" fill="#20231f" font-weight="700" text-anchor="start" letter-spacing="-3.8">Fleet Sourcing</text>
+<text x="59" y="230" font-size="30" fill="#565b54" font-weight="400" text-anchor="start">Parts procurement and order review</text>
+
+</svg>
