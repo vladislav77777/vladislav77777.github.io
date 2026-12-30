@@ -10,7 +10,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css?v=portfolio-5">
+    <link rel="stylesheet" href="style.css?v=portfolio-6">
     <script src="https://kit.fontawesome.com/fdaac89f29.js" crossorigin="anonymous"></script>
 </head>
 
@@ -204,70 +204,90 @@
                 </div>
 
                 <div class="timeline">
-                    <article class="timeline-card reveal">
+                    <article class="timeline-card reveal maxim">
                         <div class="timeline-meta">
-                            <span class="timeline-period" data-i18n="experience.maximPeriod">Aug 2023 – Present</span>
                             <div class="timeline-company">
-                                <img src="img/maxim-logo.png" alt="Maxim logo">
+                                <svg class="role-symbol" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M6 38h36M10 32h28l-2-9-5-7H17l-5 7z" /><path d="M12 23h24M16 28h3m10 0h3M14 32v3m20-3v3" /><path d="M19 11h10" stroke-width="4"/>
+                                </svg>
                                 <div>
                                     <h3>Maxim Technology</h3>
                                     <p data-i18n="experience.maximRole">Software Engineer</p>
                                 </div>
                             </div>
+                            <span class="timeline-period" data-i18n="experience.maximPeriod">Aug 2023 – Present</span>
                         </div>
-                        <p data-i18n="experience.maxim1">Led a 10-person engineering team responsible for ride pricing, order distribution, and real-time decision-making across a global mobility platform handling 15–20k RPS and $12M+ in monthly transactions.</p>
+                        <p data-i18n="experience.maxim1">I led the team responsible for ride pricing and dispatch. I set the technical roadmap, reviewed architecture decisions and owned production reliability.</p>
+                        <dl class="role-metrics">
+                            <div><dt data-i18n="experience.team">Engineers on my team</dt><dd>10</dd></div>
+                            <div><dt data-i18n="experience.peak">Requests per second at peak</dt><dd data-i18n="experience.peakValue">15–20k</dd></div>
+                            <div><dt data-i18n="experience.volume">Monthly ride transaction volume</dt><dd data-i18n="experience.volumeValue">$12M+</dd></div>
+                        </dl>
                         <div class="role-details">
                             <div>
-                                <h4 data-i18n="experience.agents">AI systems</h4>
+                                <h4 data-i18n="experience.agents">AI for payment operations</h4>
                                 <ul class="feature-list">
-                                    <li data-i18n="experience.maxim4">Introduced LLM-powered agents for payment investigations, operational incident analysis, and automated reconciliation across internal financial systems.</li>
-                                    <li data-i18n="experience.maxim5">Built a RAG-based internal engineering assistant integrating technical documentation, service dependencies, and historical incidents to accelerate production troubleshooting.</li>
-                                    <li data-i18n="experience.maxim8">Established evaluation pipelines for AI agents, including regression testing, tool-call validation, hallucination detection, and human-in-the-loop approval workflows.</li>
+                                    <li data-i18n="experience.maxim4">Built agents that compare payment records, flag discrepancies and route decisions to an operator.</li>
+                                    <li data-i18n="experience.maxim5">Created a RAG assistant that uses service dependencies, documentation and past incidents to help engineers investigate outages.</li>
+                                    <li data-i18n="experience.maxim8">Added regression tests for tool calls and checked agent conclusions against the evidence before release.</li>
                                 </ul>
                             </div>
                             <div>
-                                <h4 data-i18n="experience.engineering">Platform and leadership</h4>
+                                <h4 data-i18n="experience.engineering">Pricing and dispatch</h4>
                                 <ul class="feature-list">
-                                    <li data-i18n="experience.maxim2">Designed and implemented a distributed dynamic pricing engine incorporating real-time demand, driver availability, geospatial data, and historical ride patterns.</li>
-                                    <li data-i18n="experience.maxim3">Architected an event-driven platform for real-time processing of ride lifecycle events, enabling independent scaling of pricing, dispatch, and payment services.</li>
-                                    <li data-i18n="experience.maxim6">Led the migration of business-critical services from a monolithic architecture to independently deployable microservices, introducing resilience patterns, distributed tracing, and automated recovery.</li>
-                                    <li data-i18n="experience.maxim7">Owned technical roadmaps, architectural decisions, engineering standards, and production reliability across multiple backend services.</li>
+                                    <li data-i18n="experience.maxim2">Designed a pricing engine that combines live demand and driver availability with location data and past rides.</li>
+                                    <li data-i18n="experience.maxim3">Used ride events to decouple pricing, dispatch and payments so each service could scale independently.</li>
+                                    <li data-i18n="experience.maxim6">Led the move from a monolith to independently deployed services with distributed tracing and automatic recovery.</li>
                                 </ul>
                             </div>
                         </div>
                         <p class="role-stack">Python, Java, Go, FastAPI, LangGraph, LangChain, Temporal, PostgreSQL, Redis, Kafka, Elasticsearch, Kubernetes, AWS, Prometheus, Grafana.</p>
                     </article>
 
-                    <article class="timeline-card reveal">
+                    <article class="timeline-card reveal allica">
                         <div class="timeline-meta">
-                            <span class="timeline-period" data-i18n="experience.allicaPeriod">Feb 2021 – Jul 2023</span>
                             <div class="timeline-company">
-                                <img src="img/allica-logo.svg" alt="Allica logo">
+                                <svg class="role-symbol" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M6 19 24 8l18 11H6Zm3 17h30M6 40h36M12 23v9m8-9v9m8-9v9m8-9v9"/><circle cx="24" cy="14.5" r="1.7" fill="currentColor" stroke="none"/>
+                                </svg>
                                 <div>
                                     <h3>Allica Bank</h3>
                                     <p data-i18n="experience.allicaRole">Software Engineer</p>
                                 </div>
                             </div>
+                            <span class="timeline-period" data-i18n="experience.allicaPeriod">Feb 2021 – Jul 2023</span>
                         </div>
-                        <ul class="feature-list">
-                            <li data-i18n="experience.allica1">Built payment processing services and banking integrations handling up to 12,000 transaction requests per day.</li>
-                            <li data-i18n="experience.allica2">Hardened banking API integrations against upstream failures with input validation, timeouts, retries, and circuit breakers.</li>
-                            <li data-i18n="experience.allica3">Traced payment requests across distributed services using Jaeger and shared trace IDs. Used Prometheus and Grafana to investigate incidents.</li>
-                            <li data-i18n="experience.allica4">Introduced Avro schemas and Schema Registry compatibility checks to catch breaking changes before deploying new versions of banking services.</li>
-                        </ul>
+                        <div class="role-details">
+                            <div>
+                                <h4 data-i18n="experience.banking">Payment processing</h4>
+                                <ul class="feature-list">
+                                    <li data-i18n="experience.allica1">Built payment services and banking integrations handling up to 12,000 transaction requests a day.</li>
+                                    <li data-i18n="experience.allica2">Validated requests before calling bank APIs. Used timeouts, retries and circuit breakers to contain upstream failures.</li>
+                                </ul>
+                            </div>
+                            <div>
+                                <h4 data-i18n="experience.operations">Reliability and monitoring</h4>
+                                <ul class="feature-list">
+                                    <li data-i18n="experience.allica3">Followed payments across services with shared trace IDs in Jaeger and used Prometheus and Grafana to pinpoint failures.</li>
+                                    <li data-i18n="experience.allica4">Added Avro compatibility checks in Schema Registry to catch breaking changes before deployment.</li>
+                                </ul>
+                            </div>
+                        </div>
                         <p class="role-stack">Avro, Schema Registry, Prometheus, Grafana, Jaeger.</p>
                     </article>
 
-                    <article class="timeline-card reveal interactive-card tilt-card" data-tilt="6">
+                    <article class="timeline-card reveal education">
                         <div class="timeline-meta">
-                            <span class="timeline-period" data-i18n="experience.education">Education</span>
                             <div class="timeline-company">
-                                <img src="img/innopolis-logo.png" alt="Innopolis University logo">
+                                <svg class="role-symbol" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="m4 19 20-10 20 10-20 10L4 19Zm8 5v10q12 9 24 0V24m6-4v12"/><circle cx="42" cy="34" r="2" fill="currentColor" stroke="none"/>
+                                </svg>
                                 <div>
                                     <h3>Innopolis University</h3>
                                     <p data-i18n="experience.eduRole">BSc in Computer Science (Software Engineering)</p>
                                 </div>
                             </div>
+                            <span class="timeline-period" data-i18n="experience.education">Education</span>
                         </div>
                     </article>
                 </div>
@@ -419,7 +439,7 @@
         </div>
         <video controls playsinline muted preload="none"></video>
     </dialog>
-    <script src="script.js?v=portfolio-9"></script>
+    <script src="script.js?v=portfolio-10"></script>
 </body>
 
 </html>

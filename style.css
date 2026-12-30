@@ -734,78 +734,105 @@ html[lang="ru"] .hero-copy h1 {
 }
 
 .timeline-card {
-    overflow: hidden;
-    padding: 1.8rem 1.9rem 1.7rem 2rem;
-    transform-origin: center;
+    --brand: #61dfbd;
+    padding: clamp(1.2rem, 3vw, 2rem);
+    border-radius: var(--radius-lg);
 }
 
-.timeline-card::before {
-    content: '';
-    position: absolute;
-    inset: 0 auto 0 0;
-    width: 4px;
-    background: linear-gradient(180deg, var(--accent), var(--cyan));
+.timeline-card.maxim { --brand: #ffca43; }
+.timeline-card.allica { --brand: #ff9155; }
+
+.timeline-meta, .timeline-company {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
 }
 
 .timeline-meta {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) clamp(24rem, 32vw, 32rem);
-    align-items: start;
-    gap: 1rem 2rem;
-    margin-bottom: 1.05rem;
+    justify-content: space-between;
 }
 
-.timeline-period {
-    color: var(--cyan);
-    font-weight: 700;
-    white-space: nowrap;
+.timeline-meta:not(:last-child) {
+    margin-bottom: 1.4rem;
 }
 
-.timeline-company {
+.timeline-company h3 {
+    font-size: 1.35rem;
+    margin-bottom: .15rem;
+    line-height: 1.25;
+}
+
+.timeline-company p, .timeline-period {
+    color: var(--muted);
+    font-size: .95rem;
+}
+
+.role-symbol {
+    flex: none;
+    width: 3.75rem;
+    height: 3.75rem;
+    padding: .45rem;
+    border-radius: 1.1rem;
+    color: var(--brand);
+    background: color-mix(in srgb, currentColor 11%, #091426);
+    border: 1px solid color-mix(in srgb, currentColor 28%, transparent);
+}
+
+.role-metrics {
     display: grid;
-    grid-template-columns: 4rem minmax(0, 1fr);
-    align-items: center;
+    grid-template-columns: repeat(3, 1fr);
     gap: 1rem;
-    width: 100%;
-    justify-self: end;
+    padding-block: 1.1rem;
+    margin-block: 1.4rem;
+    border-block: 1px solid var(--border);
 }
 
-.timeline-company img {
-    width: 4rem;
-    height: 4rem;
-    border-radius: 1rem;
-    object-fit: contain;
-    background: rgba(255, 255, 255, 0.95);
-    padding: 0.55rem;
+.role-metrics div {
+    display: flex;
+    flex-direction: column-reverse;
+    justify-content: flex-end;
 }
 
-.timeline-company > div {
-    min-width: 0;
+.role-metrics div + div {
+    padding-left: 1.5rem;
+    border-left: 1px solid var(--border);
 }
 
-.timeline-company h3,
-.timeline-company p {
-    overflow-wrap: anywhere;
+.role-metrics dd {
+    font-size: clamp(1.5rem, 2.5vw, 2rem);
+    font-weight: 700;
+    line-height: 1.25;
+    letter-spacing: -.04em;
 }
 
-.timeline-company p {
+.role-metrics dt {
+    margin-top: .2rem;
+    font-size: .91rem;
     color: var(--muted);
 }
 
 .timeline-card .feature-list {
-    margin-top: 0.3rem;
-    padding-left: 1.3rem;
+    margin-top: .4rem;
+    padding-left: 1.1rem;
+}
+
+.timeline-card li {
+    color: #c9d6e8;
+    padding-left: .25rem;
+}
+
+.timeline-card li::marker {
+    color: var(--brand);
 }
 
 .role-details {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(min(100%, 25rem), 1fr));
-    gap: 1.5rem;
-    margin-top: 1.5rem;
+    gap: 1.4rem 2.5rem;
 }
 
 .role-details h4 {
-    color: var(--cyan);
+    font-size: 1.07rem;
 }
 
 .role-stack {
@@ -1180,13 +1207,57 @@ body:has(.project-player[open]) {
         flex-wrap: wrap;
     }
 
+}
+
+@media (max-width: 720px) {
     .timeline-meta {
-        grid-template-columns: 1fr;
+        align-items: start;
+        flex-direction: column;
+        gap: .75rem;
     }
 
     .timeline-company {
-        width: 100%;
-        justify-self: start;
+        gap: .75rem;
+    }
+
+    .timeline-company h3 {
+        font-size: 1.16rem;
+    }
+
+    .role-symbol {
+        width: 3rem;
+        height: 3rem;
+    }
+
+    .timeline-period {
+        font-size: .86rem;
+    }
+
+    .role-metrics {
+        grid-template-columns: 1fr;
+        gap: .7rem;
+    }
+
+    .role-metrics div {
+        display: grid;
+        grid-template-columns: 38% 1fr;
+        align-items: center;
+        gap: .5rem;
+    }
+
+    .role-metrics div + div {
+        border: 0;
+        padding: 0;
+    }
+
+    .role-metrics dd {
+        order: -1;
+        font-size: clamp(1.03rem, 4.7vw, 1.4rem);
+    }
+
+    .role-metrics dt {
+        margin-top: 0;
+        line-height: 1.35;
     }
 }
 
