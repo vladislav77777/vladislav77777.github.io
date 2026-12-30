@@ -103,7 +103,7 @@ const translations = {
             "architecture": "Architecture ↗",
             "chapters": "Video chapters ↗",
             "close": "Close ×",
-            "trace-ledger": "A driver in Porto reports a missing €765 payout. Follow the agents as they match the bank reference and uncover a €9 shortfall.",
+            "trace-ledger": "Five agents trace a missing €765 payout. Watch Temporal retry a failed bank lookup and follow the €9 difference to operator review.",
             "fleet-sourcing": "Berlin needs 118 brake kits. Compare 24 quotes and see why the agents recommend a different supplier when you allow three more days.",
             "linkTracker": "Tracks source updates and sends Telegram alerts.",
             "cookainno": "Recipe assistant with recommendations and food analysis.",
@@ -225,7 +225,7 @@ const translations = {
             "architecture": "Архитектура ↗",
             "chapters": "Главы видео ↗",
             "close": "Закрыть ×",
-            "trace-ledger": "Водитель из Порту не получил 765 €. Посмотрите, как агенты находят перевод в выписке и выясняют, что не хватает 9 €.",
+            "trace-ledger": "Пять агентов выясняют, куда пропали 765 €. После сбоя Temporal повторяет запрос к банку. Агенты находят расхождение в 9 € и передают дело оператору.",
             "fleet-sourcing": "Складу в Берлине нужно 118 комплектов тормозов. Сравните 24 предложения и узнайте, как изменится выбор агентов, если дать на доставку ещё три дня.",
             "linkTracker": "Отслеживает обновления и шлёт Telegram-уведомления.",
             "cookainno": "Recipe assistant с рекомендациями и food analysis.",
@@ -509,7 +509,7 @@ document.querySelectorAll('.film').forEach(link => {
         event.preventDefault();
         player.querySelector('strong').textContent = link.querySelector('img').alt;
         player.querySelector('a').href = link.href;
-        film.src = new URL('walkthrough.mp4', link.href).href;
+        film.src = new URL(link.dataset.video || 'walkthrough.mp4', link.href).href;
         player.showModal();
         film.play().catch(() => {
             // Native controls stay available if autoplay is blocked.
