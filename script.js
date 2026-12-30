@@ -1,7 +1,7 @@
 const translations = {
     "en": {
-        "title": "Vladislav Grigorev | AI Engineer & Tech Lead",
-        "metaDescription": "Vladislav Grigorev, AI Engineer and Tech Lead with 5+ years in banking and mobility. I design distributed systems and AI agents for payment investigations and incident response.",
+        "title": "Vladislav Grigorev | Software Engineer",
+        "metaDescription": "Vladislav Grigorev, Software Engineer with 5+ years in banking and mobility. I design distributed systems and AI agents for payment investigations and incident response.",
         "roles": [
             "Multi-agent systems",
             "Retrieval and RAG",
@@ -18,7 +18,7 @@ const translations = {
             "cv": "Open CV"
         },
         "hero": {
-            "identityRole": "AI Engineer & Tech Lead",
+            "identityRole": "Software Engineer",
             "identityContext": "Financial services · Mobility",
             "eyebrow": "AI agents · Distributed systems",
             "title": "I design AI systems for payment investigations",
@@ -30,7 +30,7 @@ const translations = {
             "fact3": "Innopolis University • BSc CS"
         },
         "panel": {
-            "status": "Tech Lead at Maxim Technology",
+            "status": "Currently at Maxim Technology",
             "note": "",
             "cardTitle": "At Maxim Technology",
             "cardItem1": "LLM agents investigate payouts and reconcile financial records.",
@@ -75,7 +75,7 @@ const translations = {
             "kicker": "Experience",
             "title": "Work and education",
             "maximPeriod": "Aug 2023 – Present",
-            "maximRole": "Software Engineer / Tech Lead",
+            "maximRole": "Software Engineer",
             "maxim1": "Led a 10-person engineering team responsible for ride pricing, order distribution, and real-time decision-making across a global mobility platform handling 15–20k RPS and $12M+ in monthly transactions.",
             "maxim2": "Designed and implemented a distributed dynamic pricing engine incorporating real-time demand, driver availability, geospatial data, and historical ride patterns.",
             "maxim3": "Architected an event-driven platform for real-time processing of ride lifecycle events, enabling independent scaling of pricing, dispatch, and payment services.",
@@ -118,12 +118,12 @@ const translations = {
             "copy": "Copy email"
         },
         "footer": {
-            "text": "AI Engineer"
+            "text": "Software Engineer"
         }
     },
     "ru": {
-        "title": "Vladislav Grigorev | AI Engineer и техлид",
-        "metaDescription": "Владислав Григорьев, AI Engineer и техлид. Более 5 лет в банковской сфере и сервисах поездок. Проектирую распределённые системы и AI-агентов для проверки платежей и разбора инцидентов.",
+        "title": "Vladislav Grigorev | Software Engineer",
+        "metaDescription": "Владислав Григорьев, Software Engineer. Более 5 лет в банковской сфере и сервисах поездок. Проектирую распределённые системы и AI-агентов для проверки платежей и разбора инцидентов.",
         "roles": [
             "Мультиагентные системы",
             "Поиск и RAG",
@@ -140,7 +140,7 @@ const translations = {
             "cv": "Открыть CV"
         },
         "hero": {
-            "identityRole": "AI Engineer и техлид",
+            "identityRole": "Software Engineer",
             "identityContext": "Финтех · Сервисы поездок",
             "eyebrow": "AI-агенты · Распределённые системы",
             "title": "Проектирую AI‑системы для проверки платежей",
@@ -152,7 +152,7 @@ const translations = {
             "fact3": "Innopolis University • бакалавриат CS"
         },
         "panel": {
-            "status": "Техлид в Maxim Technology",
+            "status": "Работаю в Maxim Technology",
             "note": "",
             "cardTitle": "В Maxim Technology",
             "cardItem1": "LLM-агенты расследуют проблемы с выплатами и сверяют записи.",
@@ -197,7 +197,7 @@ const translations = {
             "kicker": "Опыт",
             "title": "Работа и образование",
             "maximPeriod": "Август 2023 — настоящее время",
-            "maximRole": "Software Engineer / Tech Lead",
+            "maximRole": "Software Engineer",
             "maxim1": "Руководил командой из 10 человек. Мы отвечали за расчёт стоимости поездок, распределение заказов и принятие решений в реальном времени. В пике платформа обрабатывает 15–20 тыс. запросов в секунду, оборот поездок превышает $12 млн в месяц.",
             "maxim2": "Спроектировал и реализовал распределённую систему динамического ценообразования. Она учитывает текущий спрос, доступность водителей, географию и историю поездок.",
             "maxim3": "Спроектировал событийную архитектуру для обработки поездок в реальном времени. Сервисы расчёта цены, распределения заказов и платежей можно масштабировать независимо.",
@@ -240,7 +240,7 @@ const translations = {
             "copy": "Скопировать email"
         },
         "footer": {
-            "text": "AI Engineer"
+            "text": "Software Engineer"
         }
     }
 };
